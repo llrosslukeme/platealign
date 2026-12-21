@@ -8,4 +8,4 @@ Legal documents are published on the wiki:
 - [Terms of Service](https://github.com/llrosslukeme/platealign/wiki/Terms-of-Service)
 - [In-App Purchase Agreement](https://github.com/llrosslukeme/platealign/wiki/In-App-Purchase-Agreement)
 
-Support: support@platealign.app
+Support: llrosslukeme@yahoo.com
